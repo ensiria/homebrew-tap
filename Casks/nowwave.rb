@@ -1,6 +1,6 @@
 cask "nowwave" do
-  version "1.0.5"
-  sha256 "e8fc7c979a415d2fbcba03dc99c4796362d12f330e58baff1d2667d5259bbf61"
+  version "1.0.6"
+  sha256 "9574291f39858899db5994f15f23ef0d67a9baa982550e29093147e018222096"
 
   url "https://nowwave.app/download/NowWave-#{version}.dmg"
   name "NowWave"
